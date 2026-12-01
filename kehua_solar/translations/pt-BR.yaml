@@ -1,0 +1,16 @@
+configuration:
+  username:
+    name: Usuário
+    description: O mesmo login que você usa no app SolarWise ou no site energy.kehua.com.
+  password:
+    name: Senha
+    description: A senha desse login.
+  station_id:
+    name: Número da usina (opcional)
+    description: Deixe 0 para encontrar sua usina automaticamente. Só é preciso se o seu login enxerga mais de uma usina.
+  interval_minutes:
+    name: Intervalo de leitura (minutos)
+    description: De quanto em quanto tempo ler a nuvem. A nuvem da Kehua atualiza a cada ~5 minutos.
+  language:
+    name: Idioma dos sensores
+    description: Idioma dos nomes dos sensores (pt = Português, en = English).

@@ -1,0 +1,16 @@
+configuration:
+  username:
+    name: Username
+    description: The same login you use in the SolarWise app or on energy.kehua.com.
+  password:
+    name: Password
+    description: The password of that login.
+  station_id:
+    name: Plant number (optional)
+    description: Leave 0 to find your plant automatically. Only needed if your login can see more than one plant.
+  interval_minutes:
+    name: Update interval (minutes)
+    description: How often to read the cloud. The Kehua cloud updates about every 5 minutes.
+  language:
+    name: Sensor language
+    description: Language of the sensor names (en = English, pt = Português).
